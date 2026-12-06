@@ -4,6 +4,7 @@
 
 Backend Software Engineer with 3+ years of hands-on experience designing, optimizing, and evolving production Java and PostgreSQL systems for complex B2B, ERP, and white-label direct-selling platforms. Based in Brazil with daylight overlap with US and European schedules.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.seusiteup.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cezarnovaes/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cezarnovaes14@gmail.com)
 
@@ -39,12 +40,12 @@ Backend Software Engineer with 3+ years of hands-on experience designing, optimi
 
 ---
 
-### Featured Repositories
+### Featured Projects & Live Demos
 
-- **[Task-Manager](https://github.com/cezarnovaes/Task-Manager):** Production-style task management REST API built with Java 21, Spring Boot 3, PostgreSQL, Spring Security (JWT), Swagger/OpenAPI, Docker, and GitHub Actions CI.
-- **[docchat-ai](https://github.com/cezarnovaes/docchat-ai):** AI-powered PDF document Q&A backend built with Java 21, Spring Boot 3, OpenAI API, and automated CI checks.
-- **[hora-do-pico](https://github.com/cezarnovaes/hora-do-pico):** Interactive discrete-event queueing simulator for comparing operational changes under identical order workloads.
+- **[Task-Manager](https://github.com/cezarnovaes/Task-Manager)** ([Live Demo](https://tasks.seusiteup.com.br)): Task management REST API built with Java 21, Spring Boot 3.5, PostgreSQL, Spring Security (JWT), analytics endpoints, Swagger/OpenAPI, Docker Compose, and a Kanban + Live REST API Inspector UI.
+- **[docchat-ai](https://github.com/cezarnovaes/docchat-ai)** ([Live Demo](https://docchat.seusiteup.com.br)): AI-powered PDF document Q&A platform built with Java 21, Spring Boot 3, hybrid RAG retrieval with source chunk citations (zero-cost local RAG demo mode + OpenAI support), Docker Compose, and React workspace UI.
+- **[hora-do-pico](https://github.com/cezarnovaes/hora-do-pico)** ([Live Demo](https://horadopico.seusiteup.com.br)): Interactive discrete-event queueing simulator for comparing operational changes against identical order workloads, with Playwright E2E and accessibility CI.
 
 ---
 
-Open to remote **Backend Software Engineer (Java)** opportunities with international teams. Feel free to connect on [LinkedIn](https://www.linkedin.com/in/cezarnovaes/) or reach out at [cezarnovaes14@gmail.com](mailto:cezarnovaes14@gmail.com).
+Open to remote **Backend Software Engineer (Java)** opportunities with international teams. Explore my [Portfolio](https://portfolio.seusiteup.com.br), connect on [LinkedIn](https://www.linkedin.com/in/cezarnovaes/), or reach out at [cezarnovaes14@gmail.com](mailto:cezarnovaes14@gmail.com).
