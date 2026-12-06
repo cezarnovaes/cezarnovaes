@@ -1,43 +1,50 @@
-<h2 align="left">Olá 👋! Meu nome é Cézar</h2>
+# Hi, I'm Cézar Novaes
 
-###
+**Backend Software Engineer | Java, Spring Boot, PostgreSQL | Whitelabel Platforms for Direct Sales Brands**
 
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cezarnovaes&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=cezarnovaes&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div> -->
+Backend Software Engineer with 3+ years of hands-on experience designing, optimizing, and evolving production Java and PostgreSQL systems for complex B2B, ERP, and white-label direct-selling platforms. Based in Brazil with daylight overlap with US and European schedules.
 
-###
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cezarnovaes/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cezarnovaes14@gmail.com)
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+---
 
-###
+### Selected Engineering Impact
 
-<div align="left">
-  <a href="cezarnovaes14@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/cezar-novaes-12a898193/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+- **Multi-Region Career Plan & Bonus Architecture:** Re-architected a core career plan and bonus calculation module in PostgreSQL and Java into a configurable multi-region, storefront-linked model, enabling enterprise onboarding for Jequiti with 100% backward compatibility across existing multi-tenant clients.
+- **High-Impact SQL & Query Optimization:** Consolidated heavy concurrent queries on a critical reseller analytics dashboard into a single optimized PostgreSQL query, relieving server load and cutting average response time by over 85% (from 4 minutes to ~30 seconds); refactored complex ERP sales reports with CTEs and strategic materializations from 5+ minutes down to under 1 minute.
+- **Core Promotions & Cart Pricing Engine:** Refactored promotions from brand-global to regional scope across coupons, shipping, loyalty credits, and brand-injected items with zero regressions.
+- **Asynchronous Backend Processing:** Built Java multithreaded background execution with status synchronization to keep heavy ERP product grid operations non-blocking for thousands of daily users.
 
-###
+---
 
-<br clear="both">
+### Tech Stack
 
-###
+**Core Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL_Optimization-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=swagger&logoColor=white)
+
+**Infrastructure & Complementary**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI/CD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=white)
+
+---
+
+### Featured Repositories
+
+- **[Task-Manager](https://github.com/cezarnovaes/Task-Manager):** Production-style task management REST API built with Java 21, Spring Boot 3, PostgreSQL, Spring Security (JWT), Swagger/OpenAPI, Docker, and GitHub Actions CI.
+- **[docchat-ai](https://github.com/cezarnovaes/docchat-ai):** AI-powered PDF document Q&A backend built with Java 21, Spring Boot 3, OpenAI API, and automated CI checks.
+- **[hora-do-pico](https://github.com/cezarnovaes/hora-do-pico):** Interactive discrete-event queueing simulator for comparing operational changes under identical order workloads.
+
+---
+
+Open to remote **Backend Software Engineer (Java)** opportunities with international teams. Feel free to connect on [LinkedIn](https://www.linkedin.com/in/cezarnovaes/) or reach out at [cezarnovaes14@gmail.com](mailto:cezarnovaes14@gmail.com).
