@@ -42,6 +42,7 @@ Backend Software Engineer with 3+ years of hands-on experience designing, optimi
 
 ### Featured Projects & Live Demos
 
+- **[order-service](https://github.com/cezarnovaes/order-service)**: Order backend built with Java 25, Spring Boot 4, PostgreSQL and Kafka: stock that never oversells, idempotent checkout, transactional outbox, signed payment webhooks and reconciliation. Its main design choices come with tests and measurements, and it runs with one Docker Compose command.
 - **[Task-Manager](https://github.com/cezarnovaes/Task-Manager)** ([Live Demo](https://tasks.seusiteup.com.br)): Task management REST API built with Java 21, Spring Boot 3.5, PostgreSQL, Spring Security (JWT), analytics endpoints, Swagger/OpenAPI, Docker Compose, and a Kanban + Live REST API Inspector UI.
 - **[docchat-ai](https://github.com/cezarnovaes/docchat-ai)** ([Live Demo](https://docchat.seusiteup.com.br)): AI-powered PDF document Q&A platform built with Java 21, Spring Boot 3, hybrid RAG retrieval with source chunk citations (zero-cost local RAG demo mode + OpenAI support), Docker Compose, and React workspace UI.
 - **[RushHour Sim (hora-do-pico)](https://github.com/cezarnovaes/hora-do-pico)** ([Live Demo](https://rushhour.seusiteup.com.br)): Interactive discrete-event queueing simulator for comparing operational changes against identical order workloads, with Playwright E2E and accessibility CI.
